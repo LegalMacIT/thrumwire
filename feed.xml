@@ -7,6 +7,14 @@
   <description>The hum behind AI in law, and in iManage, before it becomes a headline. Published by Hector A. Cruz, LegalMac IT.</description>
   <language>en</language>
   <item>
+    <title>Hugging Face&apos;s Fall 2026 report: Qwen3.8-27B is the most-liked model ever, and Chinese labs dominate open-model uptake</title>
+    <link>https://thrumwire.com/stories/2026-12-04-hugging-face-s-fall-2026-report-qwen3/</link>
+    <guid>https://thrumwire.com/stories/2026-12-04-hugging-face-s-fall-2026-report-qwen3/</guid>
+    <pubDate>Fri, 04 Dec 2026 18:27:29 GMT</pubDate>
+    <category>Open Models in Use</category>
+    <description>The report quantifies how fast builders are adopting open models, and its finding that Chinese labs hold most of the top spots is being widely picked up while Nvidia&apos;s planned Hugging Face acquisition is under review.</description>
+  </item>
+  <item>
     <title>HSF Kramer hires six legal engineers from Norm Ai to deepen in-house AI capability</title>
     <link>https://thrumwire.com/stories/2026-11-23-hsf-kramer-hires-six-legal-engineers-from-norm/</link>
     <guid>https://thrumwire.com/stories/2026-11-23-hsf-kramer-hires-six-legal-engineers-from-norm/</guid>
@@ -157,14 +165,6 @@
     <pubDate>Mon, 26 Oct 2026 01:14:38 GMT</pubDate>
     <category>Corporate AI Moves</category>
     <description>A major global bank tied a 5% headcount cut to AI in its earnings materials, while its CEO played down AI&apos;s current role, which made the framing a talking point.</description>
-  </item>
-  <item>
-    <title>Legora raises $550M Series E at $8.8B valuation as legal AI agents move into AmLaw 50 and in-house teams</title>
-    <link>https://thrumwire.com/stories/2026-10-25-legora-raises-550m-series-e-at-8-8b/</link>
-    <guid>https://thrumwire.com/stories/2026-10-25-legora-raises-550m-series-e-at-8-8b/</guid>
-    <pubDate>Mon, 26 Oct 2026 01:13:58 GMT</pubDate>
-    <category>Law Firms &amp; AI</category>
-    <description>The round values the Stockholm-based legal AI vendor at $8.8 billion. It also lands in the same week that large firms announced multi-vendor AI strategies.</description>
   </item>
 </channel>
 </rss>
