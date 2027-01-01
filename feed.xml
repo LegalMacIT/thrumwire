@@ -7,6 +7,14 @@
   <description>The hum behind AI in law, and in iManage, before it becomes a headline. Published by Hector A. Cruz, LegalMac IT.</description>
   <language>en</language>
   <item>
+    <title>Judge refuses to reinstate 25 former Meta employees who link their layoffs to AI</title>
+    <link>https://thrumwire.com/stories/2027-01-01-judge-refuses-to-reinstate-25-former-meta-employees/</link>
+    <guid>https://thrumwire.com/stories/2027-01-01-judge-refuses-to-reinstate-25-former-meta-employees/</guid>
+    <pubDate>Fri, 01 Jan 2027 18:03:55 GMT</pubDate>
+    <category>Corporate AI Moves</category>
+    <description>The ruling is an early court test of claims that AI tilted a layoff. The judge found no evidence so far that an automated system chose who was let go, and the claims are now in private arbitration.</description>
+  </item>
+  <item>
     <title>AI legal startup Manifest acquires a New York immigration boutique, billing it as the first U.S. AI-native law firm rollup</title>
     <link>https://thrumwire.com/stories/2026-12-04-ai-legal-startup-manifest-acquires-a-new-york/</link>
     <guid>https://thrumwire.com/stories/2026-12-04-ai-legal-startup-manifest-acquires-a-new-york/</guid>
@@ -157,14 +165,6 @@
     <pubDate>Mon, 26 Oct 2026 01:15:48 GMT</pubDate>
     <category>Open-Weights Releases</category>
     <description>NVIDIA&apos;s launch post on X drew about 268,000 views, and Scale AI&apos;s MultiChallenge leaderboard result put the model 12.8 points ahead of the Gemma 4 E4B model it was built from.</description>
-  </item>
-  <item>
-    <title>Unitree unveils H2-X &apos;Kung Fu Legend Guardian&apos; humanoid in emergency-response demo video</title>
-    <link>https://thrumwire.com/stories/2026-10-25-unitree-unveils-h2-x-kung-fu-legend-guardian/</link>
-    <guid>https://thrumwire.com/stories/2026-10-25-unitree-unveils-h2-x-kung-fu-legend-guardian/</guid>
-    <pubDate>Mon, 26 Oct 2026 01:15:16 GMT</pubDate>
-    <category>AI Inventions</category>
-    <description>A promotional video shows a humanoid disarming a knife-wielding intruder and lifting a car to free a victim, which has circulated widely on social media.</description>
   </item>
 </channel>
 </rss>
