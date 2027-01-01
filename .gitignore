@@ -1,0 +1,13 @@
+# This repo is public: these never belong here.
+.DS_Store
+.env*
+*.pem
+*.key
+*.p12
+*.ini
+api_key
+phone.json
+token
+*.token
+credentials*
+TASKS.md
