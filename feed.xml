@@ -7,6 +7,14 @@
   <description>The hum behind AI in law, and in iManage, before it becomes a headline. Published by Hector A. Cruz, LegalMac IT.</description>
   <language>en</language>
   <item>
+    <title>Harvey and Legora absorb 51% of 2026 legal-tech venture funding as law firms buy both platforms</title>
+    <link>https://thrumwire.com/stories/2027-01-01-harvey-and-legora-absorb-51-of-2026-legal/</link>
+    <guid>https://thrumwire.com/stories/2027-01-01-harvey-and-legora-absorb-51-of-2026-legal/</guid>
+    <pubDate>Sat, 02 Jan 2027 00:40:18 GMT</pubDate>
+    <category>Law Firms &amp; AI</category>
+    <description>The funding split shows how concentrated legal AI has become, at the same time as City firms such as Macfarlanes openly run both leading platforms.</description>
+  </item>
+  <item>
     <title>Judge refuses to reinstate 25 former Meta employees who link their layoffs to AI</title>
     <link>https://thrumwire.com/stories/2027-01-01-judge-refuses-to-reinstate-25-former-meta-employees/</link>
     <guid>https://thrumwire.com/stories/2027-01-01-judge-refuses-to-reinstate-25-former-meta-employees/</guid>
@@ -157,14 +165,6 @@
     <pubDate>Mon, 26 Oct 2026 01:16:27 GMT</pubDate>
     <category>Corporate AI Moves</category>
     <description>A highly profitable company announced thousands of job cuts while its CEO talked about AI both as a productivity tool and as a threat to the payments model.</description>
-  </item>
-  <item>
-    <title>NVIDIA releases Nemotron 3.5 Bolt E4B, a 4GB Gemma-4-based small model for local conversational agents</title>
-    <link>https://thrumwire.com/stories/2026-10-25-nvidia-releases-nemotron-3-5-bolt-e4b/</link>
-    <guid>https://thrumwire.com/stories/2026-10-25-nvidia-releases-nemotron-3-5-bolt-e4b/</guid>
-    <pubDate>Mon, 26 Oct 2026 01:15:48 GMT</pubDate>
-    <category>Open-Weights Releases</category>
-    <description>NVIDIA&apos;s launch post on X drew about 268,000 views, and Scale AI&apos;s MultiChallenge leaderboard result put the model 12.8 points ahead of the Gemma 4 E4B model it was built from.</description>
   </item>
 </channel>
 </rss>
